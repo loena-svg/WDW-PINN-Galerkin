@@ -1,0 +1,78 @@
+{
+  "title": "WDW Etapa V - validacao de diagnosticos",
+  "reference": "L2 em relacao a Galerkin (nao contagem nodal)",
+  "cross_validation": "leave-one-seed-out: cada fold retira ambas as parametrizacoes da mesma semente",
+  "models": {
+    "A_energia": [
+      "log_energy"
+    ],
+    "B_residuo_gap": [
+      "log_rho_gap"
+    ],
+    "C_combinado_sem_nos": [
+      "log_energy",
+      "log_rho_gap"
+    ],
+    "D_combinado_com_nos": [
+      "log_energy",
+      "log_rho_gap",
+      "nodal_discordance"
+    ]
+  },
+  "comparisons": [
+    {
+      "threshold_L2": 0.0005,
+      "delta_auc_combined_vs_residual": -0.02820211515863691,
+      "delta_auc_fold_by_seed": [
+        -0.013333333333333308,
+        0.013333333333333308,
+        -0.039215686274509665
+      ],
+      "consistent_positive_on_all_three_seeds": false
+    },
+    {
+      "threshold_L2": 0.001,
+      "delta_auc_combined_vs_residual": -0.014508928571428714,
+      "delta_auc_fold_by_seed": [
+        0.0,
+        0.0,
+        0.010989010989011061
+      ],
+      "consistent_positive_on_all_three_seeds": false
+    },
+    {
+      "threshold_L2": 0.002,
+      "delta_auc_combined_vs_residual": -0.06621773288439947,
+      "delta_auc_fold_by_seed": [
+        -0.07999999999999996,
+        0.0,
+        0.01041666666666674
+      ],
+      "consistent_positive_on_all_three_seeds": false
+    },
+    {
+      "threshold_L2": 0.003,
+      "delta_auc_combined_vs_residual": 0.006000000000000005,
+      "delta_auc_fold_by_seed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "consistent_positive_on_all_three_seeds": false
+    }
+  ],
+  "limitations": [
+    "A classificacao externa é baseada no erro L2 contra Galerkin; é independente da contagem nodal, mas usa Galerkin como referencia e nao é referencia experimental.",
+    "Rho/gap é um indicador empirico normalizado, nao certificado de erro em autofuncoes.",
+    "Tres sementes apenas: avaliacao exploratoria, sem afirmacao de significancia estatistica.",
+    "Os dez estados dentro de uma execucao compartilham treinamento; nao considerar 60 observacoes independentes.",
+    "Os limiares L2 sao analises de sensibilidade predefinidas; nenhuma certificacao fisica de 'falha modal'.",
+    "Contagem nodal depende do limiar utilizado no Experimento III e pode ser instavel a pequenas oscilacoes.",
+    "Comparacao de classificadores nao demonstra por si so originalidade matematica nem generalizacao a outras equacoes."
+  ],
+  "dataset": {
+    "states": 60,
+    "runs": 6,
+    "seeds": 3
+  }
+}

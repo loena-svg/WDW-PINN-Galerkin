@@ -1,0 +1,17 @@
+{
+  "reference_domain_length": 1.25,
+  "number_of_states": 10,
+  "k_values": [
+    -1,
+    0,
+    1
+  ],
+  "lambda_values": [
+    -15.0,
+    -10.0,
+    -5.0,
+    -1.0
+  ],
+  "all_lambda_modal_valid": true,
+  "total_runtime_hours": 7.497385162833315
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using these computational materials. Registered software authors are credited in software_registration/README.md."
+title: "WDW-PINN-Galerkin: computational reproducibility materials"
+type: software
+authors:
+  - family-names: "do Couto"
+    given-names: "Loena Marins"
+  - family-names: "Ferreira"
+    given-names: "Fernando Rodrigues Trindade"
+  - family-names: "Monerat"
+    given-names: "Germano Amaral"
+  - family-names: "Monteiro"
+    given-names: "António"
+  - family-names: "Nikoofard"
+    given-names: "Vahid"
+  - family-names: "Silva"
+    given-names: "Eduardo Vasquez Corrêa"
+preferred-citation:
+  type: article
+  title: "Beyond Eigenvalue Accuracy: Modal Validation and Robustness of an Orthovariational Neural Subspace Solver for the Wheeler–DeWitt Equation"
+  authors:
+    - family-names: "do Couto"
+      given-names: "Loena Marins"
+    - family-names: "Ferreira"
+      given-names: "Fernando Rodrigues Trindade"
+    - family-names: "Monerat"
+      given-names: "Germano Amaral"
+    - family-names: "Monteiro"
+      given-names: "António"
+    - family-names: "Nikoofard"
+      given-names: "Vahid"
+    - family-names: "Silva"
+      given-names: "Eduardo Vasquez Corrêa"

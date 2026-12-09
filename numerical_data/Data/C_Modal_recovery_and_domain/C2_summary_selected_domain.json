@@ -1,0 +1,5 @@
+{
+  "sampled_domain_with_minimum_pinn_E1": 2.75,
+  "sampled_domain_with_minimum_galerkin_E1": 3.25,
+  "sampled_onset_of_galerkin_stabilization": 2.75
+}

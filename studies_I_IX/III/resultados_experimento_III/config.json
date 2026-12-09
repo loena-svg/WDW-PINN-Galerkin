@@ -1,0 +1,21 @@
+{
+  "preset": "full",
+  "device": "cpu",
+  "only": "both",
+  "out": "resultados_experimento_III",
+  "variational": 5000,
+  "residual": 4000,
+  "hidden": 128,
+  "layers": 4,
+  "fourier": 12,
+  "grid": 1200,
+  "eval_grid": 5000,
+  "lr_var": 0.0002,
+  "lr_res": 0.0001,
+  "log_every": 1125,
+  "seeds": [
+    20260905,
+    20260906,
+    20260907
+  ]
+}

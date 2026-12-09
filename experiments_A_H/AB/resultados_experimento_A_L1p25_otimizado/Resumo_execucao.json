@@ -1,0 +1,18 @@
+{
+  "L_referencia": 1.25,
+  "n_estados": 10,
+  "k_values": [
+    -1,
+    0,
+    1
+  ],
+  "lambda_values": [
+    -15.0,
+    -10.0,
+    -5.0,
+    -1.0
+  ],
+  "modalmente_valido_todos_lambda": true,
+  "tempo_total_h": 7.497385162833315,
+  "observacao": "PINN/Galerkin/RN treinados por Lambda e reutilizados para k, pois k entra como deslocamento constante de energia."
+}

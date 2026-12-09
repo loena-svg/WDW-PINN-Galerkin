@@ -1,0 +1,22 @@
+[
+  {
+    "label": "B_original",
+    "file": "studies_I_IX/I/entrada/B_L4_original.npz",
+    "states": 10,
+    "mean_L2": 0.0004819179988937881,
+    "max_L2": 0.0021949705519626926,
+    "min_diagonal_overlap": 0.9999951821100769,
+    "correct_original_saved": 7,
+    "note": "Refining by spline interpolation is NOT equivalent to reevaluation of the trained NN; for independent off-grid validity, evaluate the .pt checkpoint with the original model code."
+  },
+  {
+    "label": "C_recuperado",
+    "file": "studies_I_IX/I/entrada/C_L4_recuperado.npz",
+    "states": 10,
+    "mean_L2": 0.0008956244973001102,
+    "max_L2": 0.0019003304864740693,
+    "min_diagonal_overlap": 0.9999963887473002,
+    "correct_original_saved": 10,
+    "note": "Refining by spline interpolation is NOT equivalent to reevaluation of the trained NN; for independent off-grid validity, evaluate the .pt checkpoint with the original model code."
+  }
+]

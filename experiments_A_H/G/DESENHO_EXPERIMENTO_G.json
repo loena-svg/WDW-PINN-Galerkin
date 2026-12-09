@@ -1,0 +1,7 @@
+{
+  "title": "Experimento G — Convergência do Galerkin em N_G",
+  "objective": "Justificar quantitativamente o uso de N_G=400.",
+  "domains": [3.0, 4.0],
+  "basis_extended": [50, 100, 200, 400, 600, 800],
+  "recommended_run": "python -u experimento_G_galerkin.py --extended"
+}

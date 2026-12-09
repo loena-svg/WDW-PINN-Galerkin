@@ -1,0 +1,61 @@
+{
+  "title": "Experimento E — Ablation Study controlado em L=4",
+  "physical_parameters": {
+    "beta": 0.27,
+    "sigma": 0.9999,
+    "k": -1,
+    "Lambda": -1.0,
+    "L": 4.0,
+    "n_states": 10
+  },
+  "factors": {
+    "grid": {
+      "LOW": 900,
+      "HIGH": 1200
+    },
+    "network": {
+      "SMALL": {
+        "hidden": 128,
+        "layers": 4,
+        "fourier": 12
+      },
+      "LARGE": {
+        "hidden": 192,
+        "layers": 5,
+        "fourier": 16
+      }
+    }
+  },
+  "cases": {
+    "E00": "grid LOW + network SMALL",
+    "E10": "grid HIGH + network SMALL",
+    "E01": "grid LOW + network LARGE",
+    "E11": "grid HIGH + network LARGE"
+  },
+  "controlled_training": {
+    "var_steps": 5000,
+    "res_steps": 4000,
+    "lr_var": 0.0002,
+    "lr_res": 0.0001,
+    "lbfgs_steps": 250,
+    "restarts": 2,
+    "dtype": "float64"
+  },
+  "criteria": {
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rho_max": 0.001,
+    "norm_error": 1e-10,
+    "ortho_error": 1e-10
+  }
+}

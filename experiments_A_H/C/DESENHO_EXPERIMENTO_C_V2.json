@@ -1,0 +1,52 @@
+{
+  "C1": {
+    "L": 4.0,
+    "k": -1,
+    "Lambda": -1.0,
+    "states": 10,
+    "medium": {
+      "grid": 1200,
+      "hidden": 192,
+      "layers": 5,
+      "fourier": 16,
+      "restarts": 2
+    },
+    "high": {
+      "grid": 1500,
+      "hidden": 256,
+      "layers": 6,
+      "fourier": 24,
+      "restarts": 2
+    }
+  },
+  "C2": {
+    "L_scan": [
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0,
+      4.25,
+      4.5
+    ]
+  },
+  "criteria": {
+    "norm": 1e-10,
+    "ortho": 1e-10,
+    "rho": 0.001,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  }
+}

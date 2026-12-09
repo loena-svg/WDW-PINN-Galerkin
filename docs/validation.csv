@@ -1,0 +1,31 @@
+test,status,detail
+revision_postprocess,PASS,execution
+gap_absolute,PASS,max absolute difference 0.000e+00
+packet_gram,PASS,max absolute difference 0.000e+00
+packet_observables,PASS,max absolute difference 0.000e+00
+packet_summary,PASS,max absolute difference 0.000e+00
+IX_turning,PASS,max absolute difference 0.000e+00
+tail_probability,PASS,max absolute difference 0.000e+00
+tail_after_root,PASS,max absolute difference 0.000e+00
+checkpoint_evaluation,PASS,execution
+E_AD,PASS,max absolute difference 2.020e-14
+H_fixed_recomputed,PASS,max absolute difference 8.678e-12
+VIII,PASS,execution
+VIII_VIII_metricas.csv,PASS,max absolute difference 5.286e-12
+VIII_VIII_raizes_Pinn.csv,PASS,max absolute difference 1.000e-10
+VIII_VIII_referencia_Airy.csv,PASS,max absolute difference 5.286e-12
+IX,PASS,execution
+IX_candidate_labels,PASS,"(754, 360, 394)"
+IX_comparacao_global.csv,PASS,max absolute difference 0.000e+00
+IX_predicoes_fora_modelo.csv,PASS,max absolute difference 1.127e-09
+IX_resumo_por_estado.csv,PASS,max absolute difference 0.000e+00
+IX_validacao_por_modelo.csv,PASS,max absolute difference 0.000e+00
+D,PASS,execution
+G,PASS,execution
+H,PASS,execution
+I,PASS,execution
+II,PASS,execution
+IV,PASS,execution
+V,PASS,execution
+VI,PASS,execution
+VII,PASS,execution

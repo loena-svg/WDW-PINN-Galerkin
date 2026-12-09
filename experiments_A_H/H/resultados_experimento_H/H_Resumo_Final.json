@@ -1,0 +1,14 @@
+{
+  "experiment": "H_dense_independent_residual",
+  "n_checkpoints": 10,
+  "n_test": 5000,
+  "modal_success_train": 1.0,
+  "modal_success_dense": 1.0,
+  "rho_max_train_mean": 0.0005629998723038279,
+  "rho_max_dense_mean": 0.0006355811878369362,
+  "rho_max_dense_max": 0.0007069975843924115,
+  "DeltaE_abs_max_overall": 0.0008680936955519636,
+  "DeltaE_rel_max_overall": 0.003291475504815558,
+  "all_dense_modal_ok": true,
+  "interpretation": "Este teste nao realiza novo treinamento. Ele verifica a estabilidade da solucao neural quando o mesmo modelo e reavaliado em uma malha mais densa. A conclusao deve combinar residual, energias, Gram e nos."
+}

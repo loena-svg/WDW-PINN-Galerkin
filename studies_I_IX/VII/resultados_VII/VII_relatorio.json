@@ -1,0 +1,30 @@
+{
+  "execution": "full",
+  "states_analyzed": 80,
+  "input": "resultados_VI.zip",
+  "selected_grid": 5000,
+  "selected_threshold": 0.0001,
+  "reference": "Galerkin truncado de VI no domínio [0,4], sem fechamento rigoroso do erro de referência",
+  "certification_result": "NO_MATHEMATICAL_CERTIFICATES_PRODUCED",
+  "reason": "CSV de VI fornece máximos amostrados contra referência aproximada, sem controle entre nós, nem enclausuramento espectral ou de residual; não contém perfis e derivadas pontuais para localizar intervalos certificados.",
+  "theorem_conditions": [
+    "Um limite verdadeiro epsilon0 >= sup_x |u_neural-u_exact| (com fase/sinal fixados)",
+    "Um limite verdadeiro epsilon1 >= sup_x |u_neural_prime-u_exact_prime|",
+    "Existência: valores neurais nas extremidades de sinais opostos e módulo > epsilon0",
+    "Unicidade: derivada neural mantém sinal e |u_neural_prime|>epsilon1 em todo intervalo",
+    "Exclusão: |u_neural|>epsilon0 em todo subintervalo sem raízes"
+  ],
+  "not_theorems": [
+    "rho/gap discreto não é cota de erro",
+    "resíduos por diferenças finitas não são enclausuramentos rigorosos",
+    "estabilidade entre malhas não prova existência nem unicidade de zero",
+    "max de erro em malha não é norma L-infinito contínua"
+  ],
+  "next_requirements": [
+    "reconstruir perfis e derivadas nas regiões críticas",
+    "obter limites validados para autovalores e autofunções ou representar rigorosamente erro da referência",
+    "usar interval arithmetic ou cotas analíticas que cubram o domínio contínuo",
+    "comparar com um baseline reconhecido de localização de zeros"
+  ],
+  "source_report_status": "DIAGNOSTIC ONLY; no certified L∞ or W1∞ bound. Finite-difference residual and Galerkin reference are approximations."
+}

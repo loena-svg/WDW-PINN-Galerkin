@@ -1,0 +1,94 @@
+{
+  "preset": "full",
+  "models": [
+    "B_L4.pt",
+    "C_L4.pt",
+    "direct_seed20260905.pt",
+    "direct_seed20260906.pt",
+    "direct_seed20260907.pt",
+    "seeded_seed20260905.pt",
+    "seeded_seed20260906.pt",
+    "seeded_seed20260907.pt"
+  ],
+  "grid": 5000,
+  "states": 80,
+  "candidates": 754,
+  "label_definition": "one-to-one nearest Airy root within 0.02; evaluation and held-out labeling only",
+  "cutoff_note": "No amplitude cutoff applied when extracting candidates; sampled sign changes may miss narrow crossings.",
+  "feature_policy": "No Airy/Galerkin info in features. Reference labels USED during supervised calibration on other models; reference-independent INFERENCE only, not reference-free development.",
+  "caveats": [
+    "No interval-certified roots or error bounds.",
+    "Same physical configuration across all 8 models; between-model generalization does not establish transfer to a new potential.",
+    "Finite-difference second derivative makes residual proxy mesh-dependent.",
+    "Labels depend on root-matching tolerance; positive correspondence is not proof the candidate is physically valid.",
+    "Linear root location from sampled neural outputs; no interpolation substituted for neural function values.",
+    "AUPRC sensitive to prevalence; check held-out model folds and state dependence.",
+    "Do not claim novelty or superiority without literature comparator and external validation."
+  ],
+  "metrics": [
+    {
+      "method": "amplitude",
+      "n": 754,
+      "positives": 360,
+      "auroc": 1.0,
+      "auprc": 1.0,
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "method": "inclinacao",
+      "n": 754,
+      "positives": 360,
+      "auroc": 1.0,
+      "auprc": 0.9999999999999999,
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "method": "persistencia",
+      "n": 754,
+      "positives": 360,
+      "auroc": 0.5,
+      "auprc": 0.47745358090185674,
+      "balanced_accuracy": 0.5,
+      "precision": 0.47745358090185674,
+      "recall": 1.0
+    },
+    {
+      "method": "residuo_local",
+      "n": 754,
+      "positives": 360,
+      "auroc": 0.6866610265087423,
+      "auprc": 0.6382390632653601,
+      "balanced_accuracy": 0.648075296108291,
+      "precision": 0.6403508771929824,
+      "recall": 0.6083333333333333
+    },
+    {
+      "method": "residual_geometrico",
+      "n": 754,
+      "positives": 360,
+      "auroc": 1.0,
+      "auprc": 0.9999999999999999,
+      "balanced_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  ],
+  "validation": {
+    "status": "ok",
+    "models": [
+      "B_L4",
+      "C_L4",
+      "direct_seed20260905",
+      "direct_seed20260906",
+      "direct_seed20260907",
+      "seeded_seed20260905",
+      "seeded_seed20260906",
+      "seeded_seed20260907"
+    ],
+    "n_predictions": 3770
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "fontes": {
+    "A": "experiments_A_H/AB/resultados_mestre_AB/A_Tabela_energias.csv",
+    "B": "experiments_A_H/AB/resultados_experimento_B_final/Tabela_energias_Experimento_B.csv",
+    "C": "experiments_A_H/C/resultados_experimento_C/C1_energias_medium.csv"
+  },
+  "n_energias": 190,
+  "n_gaps_total": 540,
+  "n_gaps_adjacentes": 108,
+  "experimentos": [
+    "A",
+    "B",
+    "C"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "C1": {
+    "preset": "medium",
+    "config": {
+      "name": "medium",
+      "L": 4.0,
+      "n_grid": 1200,
+      "hidden": 192,
+      "layers": 5,
+      "fourier": 16,
+      "var_steps": 5000,
+      "res_steps": 4000,
+      "lr_var": 0.0002,
+      "lr_res": 0.0001,
+      "restarts": 2,
+      "lbfgs_steps": 250,
+      "seed": 20260905,
+      "print_every": 250
+    },
+    "restart_escolhido": 1,
+    "tempo_h": 0.1587486898055714,
+    "modal_ok": true,
+    "criterios_ok": true,
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rho_mean": 0.0004253426593399349,
+    "rho_max": 0.00048649081311719924,
+    "norm_err": 1.7763568394002505e-15,
+    "ortho_err": 6.585939509951098e-16,
+    "erro_medio_PINN_Galerkin": 0.000893267426180788,
+    "erro_max_PINN_Galerkin": 0.0035011729795140865,
+    "erro_medio_Galerkin_Analitico": 8.876432126682702e-05,
+    "erro_max_Galerkin_Analitico": 0.0007739521924475365,
+    "baseline_B_L4": {
+      "n_grid": 900,
+      "hidden": 128,
+      "layers": 4,
+      "fourier": 12,
+      "nodes": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        6,
+        7,
+        7,
+        8,
+        9
+      ],
+      "rho_mean": 0.000985,
+      "rho_max": 0.00208,
+      "erro_medio_pinn_gal": 4.673346e-06,
+      "erro_max_pinn_gal": 1.631216e-05
+    }
+  },
+  "C2": {
+    "L_min_E1_PINN_na_grade": 2.75,
+    "L_min_E1_Galerkin_na_grade": 3.25,
+    "L_inicio_estabilizacao_Galerkin_diagnostico": 2.75,
+    "observacao": "O mínimo é apenas o mínimo dentro da grade testada. Não selecionar L exclusivamente por E1; interpretar junto com residual, normalização, ortogonalidade e validade modal do C1."
+  },
+  "criterios": {
+    "normalizacao": 1e-10,
+    "ortogonalidade": 1e-10,
+    "rho_max": 0.001,
+    "nodes_esperados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "interpretacao_automatica": "L=4 tornou-se modalmente válido com capacidade ampliada. Isto apoia a hipótese de que a falha anterior estava associada à resolução/capacidade fixa, e não ao domínio isoladamente."
+}

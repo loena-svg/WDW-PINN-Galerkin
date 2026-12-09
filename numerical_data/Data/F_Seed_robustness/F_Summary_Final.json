@@ -1,0 +1,38 @@
+{
+  "experiment": "F_seed_robustness",
+  "configuration": {
+    "name": "F_seed_robustness",
+    "L": 4.0,
+    "n_grid": 1200,
+    "hidden": 192,
+    "layers": 5,
+    "fourier": 16,
+    "var_steps": 5000,
+    "res_steps": 4000,
+    "lr_var": 0.0002,
+    "lr_res": 0.0001,
+    "lbfgs_steps": 250
+  },
+  "seeds": [
+    20260905,
+    20260906,
+    20260907,
+    20260908,
+    20260909,
+    20260910,
+    20260911,
+    20260912,
+    20260913,
+    20260914
+  ],
+  "number_of_runs": 10,
+  "successful_runs": 10,
+  "success_fraction": 1.0,
+  "all_nodal_criteria_passed": true,
+  "all_acceptance_criteria_passed": true,
+  "rho_max_mean": 0.0005629998723038279,
+  "rho_max_std": 4.737506365938494e-05,
+  "error_PG_mean_of_means": 0.000893314978905182,
+  "error_PG_std_of_means": 3.343714700567368e-07,
+  "mean_passing_modes": 10.0
+}

@@ -1,0 +1,23 @@
+{
+  "preset": "full",
+  "grids": [
+    1200,
+    2500,
+    5000
+  ],
+  "basis": 250,
+  "models_requested": 8,
+  "evaluated_rows": 240,
+  "failed": [],
+  "theoretical_status": "DIAGNOSTIC ONLY; no certified L∞ or W1∞ bound. Finite-difference residual and Galerkin reference are approximations.",
+  "assumptions_not_verified": [
+    "certified spectral enclosure",
+    "full residual H^{-1} or L2 enclosure",
+    "uniform eigenfunction error bound",
+    "uniform derivative error bound",
+    "rigorous uniqueness of zero on each interval"
+  ],
+  "physical_domain": "finite Dirichlet interval [0,4]; not half-line Airy problem",
+  "root_status": "linear crossing estimates; threshold and evaluation mesh dependent",
+  "finite_difference_note": "Second derivative of Ritz-rotated sampled functions uses finite differences; refinement is essential."
+}

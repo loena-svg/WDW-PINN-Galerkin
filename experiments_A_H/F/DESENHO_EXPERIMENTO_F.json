@@ -1,0 +1,55 @@
+{
+  "title": "Experimento F — Robustez a sementes aleatórias",
+  "purpose": "Testar robustez da configuração final em L=4 à inicialização aleatória.",
+  "fixed_config": {
+    "beta": 0.27,
+    "sigma": 0.9999,
+    "k": -1,
+    "Lambda": -1.0,
+    "L": 4.0,
+    "n_states": 10,
+    "n_grid": 1200,
+    "hidden": 192,
+    "layers": 5,
+    "fourier": 16,
+    "var_steps": 5000,
+    "res_steps": 4000,
+    "lr_var": 0.0002,
+    "lr_res": 0.0001,
+    "lbfgs_steps": 250,
+    "dtype": "float64"
+  },
+  "default_seeds": [
+    20260905,
+    20260906,
+    20260907,
+    20260908,
+    20260909
+  ],
+  "criteria": {
+    "nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rho_max": 0.001,
+    "norm_error": 1e-10,
+    "ortho_error": 1e-10
+  },
+  "outputs": [
+    "seed-level metrics",
+    "mean and standard deviation across seeds",
+    "success rate",
+    "energy statistics per level",
+    "nodal success rate per level",
+    "adjacent gap statistics",
+    "checkpoints and eigenfunctions"
+  ]
+}

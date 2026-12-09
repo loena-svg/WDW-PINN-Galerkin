@@ -1,0 +1,46 @@
+{
+  "input_files": {
+    "I": "resultados_experimento_I.zip",
+    "II": "saida.zip",
+    "III": "resultados_experimento_III.zip"
+  },
+  "runs_III": 6,
+  "total_states_III": 60,
+  "correlations": {
+    "direct": {
+      "n": 30,
+      "spearman_rho_over_gap_vs_L2": 0.835817575083426,
+      "mean_L2": 0.001404870262503453,
+      "mean_rho": 0.0010172070990967016,
+      "correct_nodes": 18
+    },
+    "seeded": {
+      "n": 30,
+      "spearman_rho_over_gap_vs_L2": 0.8665183537263627,
+      "mean_L2": 0.003189927123882785,
+      "mean_rho": 0.0023889338452345145,
+      "correct_nodes": 20
+    }
+  },
+  "audit_L2_overlap": [
+    {
+      "source": "III",
+      "n": 60,
+      "max_abs_difference": 9.20271438263967e-12,
+      "mean_abs_difference": 1.0283082488723861e-12
+    },
+    {
+      "source": "II",
+      "n": 80,
+      "max_abs_difference": 4.989931547388221e-11,
+      "mean_abs_difference": 4.514517492328324e-12
+    }
+  ],
+  "not_certified_reasons": [
+    "rho_saved nao foi recalculado independentemente com norma do operador e condicoes de contorno",
+    "o gap e aproximado por autovalores de Galerkin no dominio finito",
+    "relação residual/gap é um indicador empírico e não uma cota rigorosa",
+    "ausencia de comparador com metodo alternativo de certificacao"
+  ],
+  "conclusion": "Estudo exploratorio de diagnosticos; por si so nao estabelece metodo original."
+}

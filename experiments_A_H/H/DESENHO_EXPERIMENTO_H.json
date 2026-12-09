@@ -1,0 +1,25 @@
+{
+  "title": "Experimento H — Residual em malha independente densa",
+  "training": "none",
+  "source_checkpoints": "Experiment F",
+  "train_grid": 1200,
+  "dense_test_grid": 5000,
+  "physical_parameters": {
+    "beta": 0.27,
+    "sigma": 0.9999,
+    "k": -1,
+    "Lambda": -1.0,
+    "L": 4.0,
+    "n_states": 10
+  },
+  "metrics": [
+    "rho_mean",
+    "rho_max",
+    "energy_stability",
+    "nodal_sequence",
+    "normalization",
+    "orthogonality",
+    "Gram_matrix"
+  ],
+  "preferred_scope": "all 10 Experiment F checkpoints"
+}

@@ -1,0 +1,40 @@
+{
+  "Experimento_A": {
+    "n_linhas_energia": 120,
+    "n_niveis": 10,
+    "k_values": [
+      -1,
+      0,
+      1
+    ],
+    "lambda_values": [
+      -15.0,
+      -10.0,
+      -5.0,
+      -1.0
+    ],
+    "ErroRel_PINN_Galerkin_medio": 1.605074019107553e-07,
+    "ErroRel_PINN_Galerkin_max": 3.654088606146e-06,
+    "ErroRel_PINN_Analitico_medio": 1.335884500671845,
+    "ErroRel_PINN_Analitico_max": 53.32476634928378,
+    "ErroRel_Galerkin_Analitico_medio": 1.3358843439695873,
+    "ErroRel_Galerkin_Analitico_max": 53.32476660327057
+  },
+  "Experimento_B": {
+    "L_values": [
+      1.25,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      4.0
+    ],
+    "L_recomendado_pelo_criterio": 3.0,
+    "criterio": "maior L com nós corretos, residual máximo <= 1e-3 e Gram <= 1e-10 (quando as colunas estão disponíveis)"
+  },
+  "mensagem_cientifica": {
+    "A": "Mantém L=1.25 para reprodução direta do estudo-base e testa escalabilidade até 10 modos.",
+    "B": "Varia L para separar erro de truncamento do domínio de erro do eigensolver neural.",
+    "conclusao_integrada": "A PINN conjunta pode reproduzir o espectro finito de Galerkin com alta concordância; o estudo em L mostra quando a discrepância com Airy é dominada pelo truncamento e quando surgem limitações de robustez modal."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "preset": "full",
+  "models": [
+    "B_L4.pt",
+    "C_L4.pt",
+    "direct_seed20260905.pt",
+    "direct_seed20260906.pt",
+    "direct_seed20260907.pt",
+    "seeded_seed20260905.pt",
+    "seeded_seed20260906.pt",
+    "seeded_seed20260907.pt"
+  ],
+  "grids": [
+    2500,
+    5000
+  ],
+  "states_per_model": 10,
+  "physics": {
+    "L": 4.0,
+    "k": -1,
+    "Lambda": -1.0,
+    "m": 13.621362136213623,
+    "operator_constant": -163.47269290385387,
+    "operator_slope": 54.48544854485449
+  },
+  "reference": "Airy solution of finite-interval Dirichlet eigenproblem, eigenvalue parameter for H= -d2+V; physical E=operator eigenvalue/(2m)",
+  "airy_galerkin_max_eig_discrepancy": 8.569145393266808e-12,
+  "claim": "Numerical comparison only; no interval arithmetic, no validated global derivative bounds and no rigorous certificates of PINN root completeness.",
+  "notes": [
+    "Direct neural function reevaluation with a fixed QR/Ritz transformation determined on the fit grid.",
+    "Root isolation starts from a sampled sign-change scan, followed by brentq on the neural function; it may miss tangent or narrow sign changes.",
+    "Airy normalization and energy comparison are on finite [0,4], NOT half-line Airy spectrum.",
+    "Sensitivity to cutoff is descriptive, not physical proof of nodal identity."
+  ]
+}

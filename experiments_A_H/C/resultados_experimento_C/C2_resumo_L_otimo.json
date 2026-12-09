@@ -1,0 +1,6 @@
+{
+  "L_min_E1_PINN_na_grade": 2.75,
+  "L_min_E1_Galerkin_na_grade": 3.25,
+  "L_inicio_estabilizacao_Galerkin_diagnostico": 2.75,
+  "observacao": "O mínimo é apenas o mínimo dentro da grade testada. Não selecionar L exclusivamente por E1; interpretar junto com residual, normalização, ortogonalidade e validade modal do C1."
+}

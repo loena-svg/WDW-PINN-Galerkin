@@ -1,0 +1,17 @@
+{
+  "description": "Direct reevaluation of B and C neural checkpoints; no retraining, no interpolation",
+  "grids": [
+    900,
+    2500,
+    5000,
+    10000
+  ],
+  "thresholds": [
+    0.01,
+    0.001,
+    0.0001,
+    1e-05,
+    1e-06
+  ],
+  "qr_note": "QR and Ritz recomputed for each evaluation grid; discretization effects and sign choices may change"
+}

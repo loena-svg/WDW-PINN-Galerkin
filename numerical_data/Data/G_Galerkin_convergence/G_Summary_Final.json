@@ -1,0 +1,49 @@
+{
+  "experiment": "G_Galerkin_convergence",
+  "physical_parameters": {
+    "beta": 0.27,
+    "sigma": 0.9999,
+    "k": -1,
+    "Lambda": -1.0,
+    "n_states": 10
+  },
+  "domains": [
+    3.0,
+    4.0
+  ],
+  "basis_sizes": [
+    50,
+    100,
+    200,
+    400,
+    600,
+    800
+  ],
+  "N_G_reference": 800,
+  "diagnostic_NG400": [
+    {
+      "L": 3.0,
+      "basis_size_tested": 400,
+      "basis_size_reference": 800,
+      "mean_absolute_error": 6.51020903852384e-13,
+      "maximum_absolute_error": 2.119637798614349e-12,
+      "error_rel_mean": 6.353059406410781e-13,
+      "error_rel_max": 3.053621623730216e-12,
+      "todos_10_rel_lt_1e_6": true,
+      "todos_10_rel_lt_1e_8": true,
+      "todos_10_rel_lt_1e_10": true
+    },
+    {
+      "L": 4.0,
+      "basis_size_tested": 400,
+      "basis_size_reference": 800,
+      "mean_absolute_error": 6.502576255229542e-13,
+      "maximum_absolute_error": 1.1509682096288998e-12,
+      "error_rel_mean": 8.169369140815462e-13,
+      "error_rel_max": 3.580031948275105e-12,
+      "todos_10_rel_lt_1e_6": true,
+      "todos_10_rel_lt_1e_8": true,
+      "todos_10_rel_lt_1e_10": true
+    }
+  ]
+}
